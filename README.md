@@ -4,10 +4,20 @@ Türkçe / İngilizce, mobil uyumlu kişisel CV sitesi. GitHub Pages üzerinde s
 
 ## GitHub Pages güncellemesi
 1. GitHub repository: `ahmetkalenderoglu/ahmetkalenderoglu.github.io`
-2. Bu klasörün **içindeki tüm dosya ve klasörleri** repository ana dizinine yükleyin; `index.html` kök dizinde olmalı.
+2. Bu paketteki dosyaları repository ana dizinine aynı klasör yapısıyla yükleyin; `index.html` kök dizinde olmalı.
 3. Var olan dosyaların üzerine yazın ve `main` branch üzerine commit edin.
-4. Settings → Pages bölümünde `main` / `/ (root)` seçili olmalı.
-5. Yayın adresi: https://ahmetkalenderoglu.github.io
+4. **Silmeyin:** `assets/images/profile.jpg` ve `cv/ahmet-kalenderoglu-cv-tr.pdf` repoda kalmalı (bu pakette yoktur, site onları kullanır).
+5. Settings → Pages bölümünde `main` / `/ (root)` seçili olmalı.
+6. Yayın adresi: https://ahmetkalenderoglu.github.io
+
+## Dil
+- Varsayılan dil Türkçe; sağ üstteki TR / EN düğmesiyle değişir ve tarayıcıda hatırlanır.
+- Doğrudan İngilizce bağlantı: https://ahmetkalenderoglu.github.io/?lang=en
+- Metinler `index.html` içinde yan yana durur: `<span class="tr">…</span><span class="en">…</span>`. Bir metni düzeltirken iki dili de güncelleyin.
+
+## Profil fotoğrafı
+- Fotoğraf `assets/images/profile.jpg` dosyasından gelir (dikey, 4:5 oranında kırpılarak gösterilir).
+- Değiştirmek için yeni fotoğrafı aynı adla bu klasöre yükleyin. En az 800 × 1000 px önerilir.
 
 ## Gizlilik
 - Kaynak/orijinal CV PDF'si pakete dahil değildir.
@@ -16,8 +26,8 @@ Türkçe / İngilizce, mobil uyumlu kişisel CV sitesi. GitHub Pages üzerinde s
 - İletişim bölümünde yalnızca CV sahibinin kendi iletişim bilgileri ve LinkedIn profili bulunur.
 
 ## Dosyalar
-- `index.html`: web sitesi
+- `index.html`: web sitesi (TR + EN içerik)
 - `assets/css/style.css`: tasarım ve responsive düzen
 - `assets/js/main.js`: dil seçimi ve mobil menü
-- `assets/images/profile.jpg`: profil fotoğrafı
-- `cv/ahmet-kalenderoglu-cv-tr.pdf`: kamuya açık, düzenlenmiş Türkçe CV
+- `assets/images/profile.jpg`: profil fotoğrafı (repoda mevcut)
+- `cv/ahmet-kalenderoglu-cv-tr.pdf`: kamuya açık, düzenlenmiş Türkçe CV (repoda mevcut)

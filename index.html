@@ -1,127 +1,294 @@
 <!doctype html>
-<html lang="tr">
+<html lang="tr" data-lang="tr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101d30">
-  <meta name="description" content="Ahmet Kalenderoğlu — IT & ERP Project Manager. ERP, perakende teknolojileri, süreç yönetimi ve entegrasyon deneyimi.">
-  <title>Ahmet Kalenderoğlu | IT & ERP Project Manager</title>
+  <meta name="theme-color" content="#0F1B2D">
+  <title>Ahmet Kalenderoğlu | Dijitalleşme &amp; BT Yöneticisi</title>
+  <meta name="description" content="Ahmet Kalenderoğlu — Dijitalleşme ve Bilgi Teknolojileri Yöneticisi. ERP ve üretim sistemleri, altyapı ve güvenlik, BT bütçesi ve tedarikçi yönetimi. İstanbul.">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Ahmet Kalenderoğlu | Dijitalleşme & BT Yöneticisi">
+  <meta property="og:description" content="ERP ve üretim sistemleri, altyapı ve güvenlik, BT bütçesi ve tedarikçi yönetimi. 20 yıllık deneyim.">
+  <meta property="og:url" content="https://ahmetkalenderoglu.github.io/">
+  <meta property="og:image" content="https://ahmetkalenderoglu.github.io/assets/images/profile.jpg">
+  <link rel="canonical" href="https://ahmetkalenderoglu.github.io/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    (function () {
+      var l = null;
+      try { l = new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang'); } catch (e) {}
+      if (l === 'en' || l === 'tr') { document.documentElement.setAttribute('data-lang', l); document.documentElement.lang = l; }
+    })();
+  </script>
 </head>
 <body>
-  <div class="page-shell">
-    <header class="topbar">
-      <a class="wordmark" href="#home" aria-label="Ahmet Kalenderoğlu ana sayfa">AK<span>.</span></a>
-      <nav class="nav" aria-label="Main navigation">
-        <a href="#about" data-i18n="navAbout">Hakkımda</a>
-        <a href="#experience" data-i18n="navExperience">Deneyim</a>
-        <a href="#expertise" data-i18n="navExpertise">Uzmanlık</a>
-        <a href="#education" data-i18n="navEducation">Eğitim</a>
-        <a href="#contact" data-i18n="navContact">İletişim</a>
+  <a class="skip-link" href="#main"><span class="tr">İçeriğe geç</span><span class="en">Skip to content</span></a>
+
+  <header class="hero-wrap" id="home">
+    <div class="container topbar">
+      <a class="wordmark" href="#home" aria-label="Ahmet Kalenderoğlu">AK<span>.</span></a>
+      <nav class="nav" id="siteNav" aria-label="Menü">
+        <a href="#about"><span class="tr">Hakkımda</span><span class="en">About</span></a>
+        <a href="#work"><span class="tr">Öne çıkanlar</span><span class="en">Highlights</span></a>
+        <a href="#experience"><span class="tr">Deneyim</span><span class="en">Experience</span></a>
+        <a href="#expertise"><span class="tr">Uzmanlık</span><span class="en">Expertise</span></a>
+        <a href="#education"><span class="tr">Eğitim</span><span class="en">Education</span></a>
+        <a href="#contact"><span class="tr">İletişim</span><span class="en">Contact</span></a>
       </nav>
       <div class="top-actions">
-        <button class="language-toggle" id="languageToggle" type="button" aria-label="Switch language">EN</button>
-        <a class="header-cta" href="cv/ahmet-kalenderoglu-cv-tr.pdf" download data-i18n="downloadCv">CV'yi İndir <span>↗</span></a>
+        <div class="lang-switch" role="group" aria-label="Dil / Language">
+          <button type="button" data-set-lang="tr" aria-pressed="true">TR</button>
+          <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn-accent btn-sm hide-mobile" href="cv/ahmet-kalenderoglu-cv-tr.pdf" download><span class="tr">CV'yi indir</span><span class="en">Download CV</span></a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-controls="siteNav" aria-expanded="false" aria-label="Menü">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+        </button>
       </div>
-      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
-    </header>
+    </div>
 
-    <main>
-      <section class="hero" id="home">
-        <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="heroEyebrow">ERP • PERAKENDE TEKNOLOJİLERİ • DİJİTAL DÖNÜŞÜM</span></div>
-          <h1>Ahmet<br><span>Kalenderoğlu</span></h1>
-          <p class="hero-role" data-i18n="heroRole">IT & ERP Project Manager</p>
-          <p class="hero-intro" data-i18n="heroIntro">Kurumsal ERP uygulamaları, perakende operasyonları ve teknoloji entegrasyonları arasında köprü kuruyorum. Teknik uzmanlığı iş süreçleriyle birleştirerek sürdürülebilir ve verimli çözümler geliştiriyorum.</p>
+    <div class="container hero">
+      <div class="hero-copy">
+        <div class="status-pill"><span class="status-dot"></span><span class="tr">Şu an Koton'da — Kurumsal Uygulamalar Yöneticisi, ekip lideri</span><span class="en">Currently at Koton — Enterprise Applications Manager, team lead</span></div>
+        <h1>Ahmet<br>Kalenderoğlu</h1>
+        <p class="hero-role"><span class="tr">DİJİTALLEŞME &amp; BİLGİ TEKNOLOJİLERİ YÖNETİCİSİ</span><span class="en">DIGITALIZATION &amp; INFORMATION TECHNOLOGY MANAGER</span></p>
+        <p class="hero-lead"><span class="tr">Üretim ve perakende şirketlerinde BT'yi <em>uçtan uca</em> yönetiyorum: ERP ve üretim sistemleri, altyapı ve güvenlik, bütçe ve tedarikçiler.</span><span class="en">I manage IT <em>end to end</em> in manufacturing and retail companies: ERP and production systems, infrastructure and security, budget and vendors.</span></p>
+        <p class="hero-sub"><span class="tr">20 yıllık deneyim, ekip yönetimi ve iş birimleriyle yakın çalışma. Teknolojiyi iş süreçleriyle buluşturarak sürdürülebilir dönüşüm sağlıyorum. İstanbul.</span><span class="en">20 years of experience, team leadership and close work with business units. I bring technology and business processes together for lasting transformation. Istanbul.</span></p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#experience"><span class="tr">Deneyimi incele</span><span class="en">View experience</span></a>
+          <a class="btn btn-ghost" href="#contact"><span class="tr">İletişime geç</span><span class="en">Get in touch</span></a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="photo"><img src="assets/images/profile.jpg" alt="Ahmet Kalenderoğlu" width="420" height="525"></div>
+        <div class="focus-card">
+          <span class="focus-label"><span class="tr">ODAK ALANI</span><span class="en">FOCUS</span></span>
+          <strong><span class="tr">ERP · Üretim · Altyapı · Bütçe</span><span class="en">ERP · Production · Infrastructure · Budget</span></strong>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="container proof" aria-label="Öne çıkanlar">
+      <div class="proof-grid">
+        <div class="proof-item"><strong><span class="tr">20 yıl</span><span class="en">20 years</span></strong><span class="tr">BT ve ERP deneyimi (2006'dan beri)</span><span class="en">IT and ERP experience (since 2006)</span></div>
+        <div class="proof-item"><strong><span class="tr">Ekip lideri</span><span class="en">Team lead</span></strong><span class="tr">Koton'da kurumsal uygulamalar ekibi</span><span class="en">Enterprise applications team at Koton</span></div>
+        <div class="proof-item"><strong><span class="tr">Üretim</span><span class="en">Production</span></strong><span class="tr">Mekin ve Koton'da üretim sistemleri desteği</span><span class="en">Production systems support at Mekin and Koton</span></div>
+        <div class="proof-item"><strong><span class="tr">Bütçe</span><span class="en">Budget</span></strong><span class="tr">BT bütçesi, sözleşme ve tedarikçi yönetimi</span><span class="en">IT budget, contracts and vendor management</span></div>
+      </div>
+    </section>
+
+    <section class="container section about" id="about">
+      <div class="about-head">
+        <span class="kicker"><span class="tr">HAKKIMDA</span><span class="en">ABOUT</span></span>
+        <h2><span class="tr">Teknolojiyi işin gerçek ihtiyaçlarıyla buluşturuyorum.</span><span class="en">I connect technology with what the business really needs.</span></h2>
+      </div>
+      <div class="about-text">
+        <p><span class="tr">Kariyerime IT altyapı ve son kullanıcı desteğinde başladım. Mekin'de BT'nin tamamından sorumlu oldum: bütçe, tedarikçi sözleşmeleri ve merkez taşınması dahil. Bugün Koton'da kurumsal uygulamalar ekibini yönetiyorum.</span><span class="en">I started my career in IT infrastructure and end-user support. At Mekin I was responsible for all of IT, including the budget, vendor contracts and the headquarters relocation. Today I lead the enterprise applications team at Koton.</span></p>
+        <p><span class="tr">Nebim V3'te uzmanım; farklı ERP'lerle de çalıştım ve ERP mantığına hakimim. Mekin'de ve bugün Koton'da üretim süreçlerine sistem desteği veriyorum.</span><span class="en">I am a Nebim V3 specialist, have worked with other ERP systems and know how ERP works end to end. At Mekin, and today at Koton, I support production processes on the systems side.</span></p>
+        <p><span class="tr">Önceliğim; güvenilir, sürdürülebilir ve operasyonu kesintiye uğratmayan çözümler üretmek.</span><span class="en">My priority is reliable, sustainable solutions that keep operations running without interruption.</span></p>
+      </div>
+    </section>
+
+    <section class="container section" id="work">
+      <div class="section-head split">
+        <div>
+          <span class="kicker"><span class="tr">ÖNE ÇIKAN İŞLER</span><span class="en">HIGHLIGHTS</span></span>
+          <h2><span class="tr">Sorumluluk aldığım işler.</span><span class="en">Work I have owned.</span></h2>
+        </div>
+        <p class="section-lead"><span class="tr">Görev listesi yerine kısa vaka özetleri.</span><span class="en">Short case summaries instead of a task list.</span></p>
+      </div>
+      <div class="case-grid">
+        <article class="card case">
+          <span class="meta"><span class="tr">Süvari · Elle · Dijitalleşme</span><span class="en">Süvari · Elle · Digitalization</span></span>
+          <h3><span class="tr">ERP, e-dönüşüm ve entegrasyonlar</span><span class="en">ERP, e-transformation and integrations</span></h3>
+          <p><span class="tr">Nebim V3 süreç tasarımı; e-fatura, e-arşiv, e-irsaliye ve e-ticaret entegrasyonları; versiyon geçişi, UAT ve canlıya alma.</span><span class="en">Nebim V3 process design; e-invoice, e-archive, e-waybill and e-commerce integrations; version upgrades, UAT and go-live.</span></p>
+        </article>
+        <article class="card case">
+          <span class="meta">Koton · Mekin</span>
+          <h3><span class="tr">Üretim süreçlerine sistem desteği</span><span class="en">Systems support for production</span></h3>
+          <p><span class="tr">Üretim operasyonlarında ERP ve ilgili sistemlerin kesintisiz çalışması için süreç ve kullanıcı desteği.</span><span class="en">Process and user support to keep ERP and related systems running smoothly in production operations.</span></p>
+        </article>
+        <article class="card case">
+          <span class="meta">Mekin · 2016–2019</span>
+          <h3><span class="tr">BT bütçesi ve tedarikçi yönetimi</span><span class="en">IT budget and vendor management</span></h3>
+          <p><span class="tr">Sunucu, firewall, telefon, alarm ve diğer tüm BT kalemlerinin bütçesini hazırladım; teklif, fiyat ve sözleşme süreçlerini yürüttüm.</span><span class="en">Prepared the budget for servers, firewall, telephony, alarm and all other IT items; ran the quotation, pricing and contract processes.</span></p>
+        </article>
+        <article class="card case">
+          <span class="meta"><span class="tr">Mekin · Merkez taşınması</span><span class="en">Mekin · HQ relocation</span></span>
+          <h3><span class="tr">Yeni merkezde BT altyapısının kurulması</span><span class="en">Building IT infrastructure at the new HQ</span></h3>
+          <p><span class="tr">Merkez taşınmasında sunucu, ağ, firewall, telefon ve alarm sistemlerinin kurulumunu ve geçişini yönettim.</span><span class="en">Led the setup and migration of servers, network, firewall, telephony and alarm systems during the headquarters move.</span></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container section" id="experience">
+      <div class="section-head">
+        <span class="kicker"><span class="tr">DENEYİM</span><span class="en">EXPERIENCE</span></span>
+        <h2><span class="tr">İki dönem, tek yön.</span><span class="en">Two phases, one direction.</span></h2>
+      </div>
+
+      <div class="phase">
+        <div class="phase-title">
+          <strong><span class="tr">BT Yönetimi &amp; Dijitalleşme</span><span class="en">IT Management &amp; Digitalization</span></strong>
+          <span>2016 — <span class="tr">bugün</span><span class="en">present</span></span>
+        </div>
+        <div class="phase-list">
+          <article class="job job-current">
+            <div class="job-main">
+              <h3><span class="tr">Kurumsal Uygulamalar Yöneticisi</span><span class="en">Enterprise Applications Manager</span> · Koton</h3>
+              <p><span class="tr">Kurumsal uygulamalar ekibini yönetiyorum; iş süreçlerini ve üretimi destekleyen sistemlerin sürekliliğinden sorumluyum.</span><span class="en">I lead the enterprise applications team and am responsible for the continuity of systems that support business processes and production.</span></p>
+            </div>
+            <span class="badge">04.2026 — <span class="tr">GÜNCEL</span><span class="en">CURRENT</span></span>
+          </article>
+          <article class="job">
+            <span class="job-date">06.2024 — 12.2025</span>
+            <div class="job-main">
+              <h3><span class="tr">ERP Proje Yöneticisi</span><span class="en">ERP Project Manager</span> · Süvari</h3>
+              <p><span class="tr">Nebim V3 modülleri, süreç tasarımı, e-dönüşüm, entegrasyonlar, versiyon geçişleri; Stored Procedure, Trigger ve T-SQL raporlama.</span><span class="en">Nebim V3 modules, process design, e-transformation, integrations, version upgrades; stored procedures, triggers and T-SQL reporting.</span></p>
+            </div>
+          </article>
+          <article class="job">
+            <span class="job-date">01.2023 — 03.2024</span>
+            <div class="job-main">
+              <h3><span class="tr">Kurucu</span><span class="en">Founder</span> · CTRL TECH LTD (UK)</h3>
+              <p><span class="tr">İngiltere'deki firmalara ERP ve teknoloji altyapısı danışmanlığı, eğitim ve kurulum.</span><span class="en">ERP and technology infrastructure consulting, training and implementation for companies in the UK.</span></p>
+            </div>
+          </article>
+          <article class="job">
+            <span class="job-date">09.2022 — 01.2023</span>
+            <div class="job-main">
+              <h3><span class="tr">ERP Sistem Yöneticisi</span><span class="en">ERP System Administrator</span> · Gizia Moda</h3>
+              <p><span class="tr">Nebim V3 desteği, e-ticaret ve depo-raf takip entegrasyonları.</span><span class="en">Nebim V3 support, e-commerce and warehouse shelf-tracking integrations.</span></p>
+            </div>
+          </article>
+          <article class="job">
+            <span class="job-date">10.2021 — 08.2022</span>
+            <div class="job-main">
+              <h3><span class="tr">Bilgi İşlem Yöneticisi</span><span class="en">IT Manager</span> · Elle Ayakkabı</h3>
+              <p><span class="tr">Nebim V3 süreç tasarımı, omni-channel, e-dönüşüm, sunucu, Active Directory ve mağaza teknolojileri.</span><span class="en">Nebim V3 process design, omni-channel, e-transformation, servers, Active Directory and store technologies.</span></p>
+            </div>
+          </article>
+          <article class="job">
+            <span class="job-date">12.2019 — 10.2021</span>
+            <div class="job-main">
+              <h3><span class="tr">ERP Proje Yöneticisi</span><span class="en">ERP Project Manager</span> · AVS Bilişim</h3>
+              <p><span class="tr">Nebim V3 bayisinde kurulum, eğitim, uyarlama, entegrasyon ve versiyon geçişleri; Windows Server ve SQL Server kurulumları.</span><span class="en">Implementation, training, customization, integration and version upgrades at a Nebim V3 partner; Windows Server and SQL Server installations.</span></p>
+            </div>
+          </article>
+          <article class="job">
+            <span class="job-date">02.2016 — 11.2019</span>
+            <div class="job-main">
+              <h3><span class="tr">Bilgi İşlem Müdürü</span><span class="en">Head of IT</span> · Mekin Saraciye</h3>
+              <p><span class="tr">BT bütçesi, tedarikçi sözleşmeleri, merkez taşınması; üretim ve mağaza operasyonlarının BT sürekliliği.</span><span class="en">IT budget, vendor contracts, headquarters relocation; IT continuity for production and store operations.</span></p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="phase phase-compact">
+        <div class="phase-title">
+          <strong><span class="tr">IT Altyapı &amp; Destek</span><span class="en">IT Infrastructure &amp; Support</span></strong>
+          <span>2006 — 2015</span>
+        </div>
+        <div class="phase-list compact">
+          <div class="row"><span class="job-date">2010 — 2015</span><span><b><span class="tr">Bilgi İşlem Uzman Yardımcısı</span><span class="en">Assistant IT Specialist</span></b> · BEDAŞ <span class="tr">(staj dahil)</span><span class="en">(incl. internship)</span></span></div>
+          <div class="row"><span class="job-date">2006 — 2010</span><span><b><span class="tr">Bilgi İşlem Elemanı</span><span class="en">IT Technician</span></b> · Desmer</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section" id="expertise">
+      <div class="section-head">
+        <span class="kicker"><span class="tr">UZMANLIK</span><span class="en">EXPERTISE</span></span>
+        <h2><span class="tr">İş ve teknoloji kesişiminde.</span><span class="en">Where business meets technology.</span></h2>
+      </div>
+      <div class="skill-grid">
+        <div class="card skill">
+          <h3><span class="tr">Dijitalleşme &amp; Süreç Yönetimi</span><span class="en">Digitalization &amp; Process Management</span></h3>
+          <ul class="tags"><li><span class="tr">İhtiyaç analizi</span><span class="en">Requirements analysis</span></li><li><span class="tr">Süreç tasarımı</span><span class="en">Process design</span></li><li><span class="tr">Proje takibi</span><span class="en">Project tracking</span></li><li>UAT</li><li><span class="tr">Canlıya geçiş</span><span class="en">Go-live</span></li></ul>
+        </div>
+        <div class="card skill">
+          <h3><span class="tr">BT Yönetimi, Bütçe &amp; Tedarikçiler</span><span class="en">IT Management, Budget &amp; Vendors</span></h3>
+          <ul class="tags"><li><span class="tr">Ekip yönetimi</span><span class="en">Team leadership</span></li><li><span class="tr">BT bütçesi</span><span class="en">IT budget</span></li><li><span class="tr">Teklif &amp; sözleşme</span><span class="en">Quotes &amp; contracts</span></li><li><span class="tr">Tedarikçi yönetimi</span><span class="en">Vendor management</span></li></ul>
+        </div>
+        <div class="card skill">
+          <h3><span class="tr">ERP &amp; Üretim Sistemleri</span><span class="en">ERP &amp; Production Systems</span></h3>
+          <ul class="tags"><li><span class="tr">Nebim V3 (uzman)</span><span class="en">Nebim V3 (expert)</span></li><li><span class="tr">Farklı ERP deneyimi</span><span class="en">Other ERP experience</span></li><li><span class="tr">Üretim desteği</span><span class="en">Production support</span></li><li><span class="tr">Depo süreçleri</span><span class="en">Warehouse processes</span></li></ul>
+        </div>
+        <div class="card skill">
+          <h3><span class="tr">Altyapı &amp; Güvenlik</span><span class="en">Infrastructure &amp; Security</span></h3>
+          <ul class="tags"><li>Firewall</li><li>Windows Server</li><li>Active Directory</li><li>VMware</li><li>VPN</li><li><span class="tr">Yedekleme</span><span class="en">Backup</span></li></ul>
+        </div>
+        <div class="card skill">
+          <h3><span class="tr">Entegrasyon &amp; E-Dönüşüm</span><span class="en">Integration &amp; E-Transformation</span></h3>
+          <ul class="tags"><li><span class="tr">E-fatura</span><span class="en">E-invoice</span></li><li><span class="tr">E-arşiv</span><span class="en">E-archive</span></li><li><span class="tr">E-irsaliye</span><span class="en">E-waybill</span></li><li><span class="tr">E-ticaret</span><span class="en">E-commerce</span></li><li>Omni-channel</li></ul>
+        </div>
+        <div class="card skill">
+          <h3><span class="tr">SQL &amp; Veri Raporlama</span><span class="en">SQL &amp; Data Reporting</span></h3>
+          <ul class="tags"><li>SQL Server</li><li>T-SQL</li><li>Stored Procedure</li><li>Trigger</li><li>JSON</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section edu" id="education">
+      <div class="card edu-main">
+        <span class="kicker"><span class="tr">EĞİTİM</span><span class="en">EDUCATION</span></span>
+        <div class="edu-highlight">
+          <span class="edu-date">07.2026 — <span class="tr">DEVAM EDİYOR</span><span class="en">ONGOING</span></span>
+          <strong><span class="tr">Siber Güvenlik — Yüksek Lisans</span><span class="en">Cyber Security — Master's Degree</span></strong>
+          <span><span class="tr">Ahmet Yesevi Üniversitesi</span><span class="en">Ahmet Yesevi University</span></span>
+        </div>
+        <div class="edu-item"><strong><span class="tr">İşletme — Lisans</span><span class="en">Business Administration — Bachelor's</span></strong><span><span class="tr">Anadolu Üniversitesi AÖF</span><span class="en">Anadolu University, Open Education</span> · 2011–2015</span></div>
+        <div class="edu-item"><strong><span class="tr">Bilgisayar Teknolojisi ve Programlama — Ön Lisans</span><span class="en">Computer Technology and Programming — Associate Degree</span></strong><span><span class="tr">Mersin Üniversitesi</span><span class="en">Mersin University</span> · 2006–2010</span></div>
+      </div>
+      <div class="edu-side">
+        <div class="card">
+          <span class="kicker"><span class="tr">SERTİFİKALAR</span><span class="en">CERTIFICATES</span></span>
+          <ul class="plain-list">
+            <li>Server Management · 2019</li>
+            <li>HTML5 &amp; CSS3 · 2020</li>
+            <li><span class="tr">Web Tasarım</span><span class="en">Web Design</span> · 2014</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="kicker"><span class="tr">DİLLER</span><span class="en">LANGUAGES</span></span>
+          <div class="langs">
+            <span><b><span class="tr">Türkçe</span><span class="en">Turkish</span></b> · <span class="tr">Ana dil</span><span class="en">Native</span></span>
+            <span><b><span class="tr">İngilizce</span><span class="en">English</span></b> · <span class="tr">Orta</span><span class="en">Intermediate</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section" id="contact">
+      <div class="contact-card">
+        <div class="contact-copy">
+          <h2><span class="tr">Dijitalleşme yolculuğunuzda birlikte çalışalım.</span><span class="en">Let's work together on your digitalization journey.</span></h2>
+          <p><span class="tr">Dijitalleşme ve BT yönetimi pozisyonları, ERP projeleri ve teknoloji iş birlikleri için yazın.</span><span class="en">Get in touch about digitalization and IT management roles, ERP projects and technology partnerships.</span></p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#experience" data-i18n="exploreExperience">Deneyimimi Keşfet <span>↓</span></a>
-            <a class="text-link" href="mailto:ahmetkalenderoglu@gmail.com" data-i18n="contactMe">İletişime Geç <span>↗</span></a>
-          </div>
-          <div class="hero-meta"><span>İSTANBUL, TÜRKİYE</span><span class="meta-dot"></span><span data-i18n="careerSince">2006'DAN BERİ</span></div>
-        </div>
-        <div class="hero-visual">
-          <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
-          <div class="profile-frame"><img src="assets/images/profile.jpg" alt="Ahmet Kalenderoğlu"></div>
-          <div class="floating-note note-top"><span class="note-icon">↗</span><span data-i18n="noteTop">Süreç & Proje Yönetimi</span></div>
-          <div class="floating-note note-bottom"><span class="status-dot"></span><span data-i18n="noteBottom">İş odaklı teknoloji yaklaşımı</span></div>
-          <div class="visual-index">01 <span>/ 05</span></div>
-        </div>
-      </section>
-
-      <section class="stats-strip" aria-label="Career highlights">
-        <div class="stat"><strong>2006</strong><span data-i18n="statStart">Kariyer başlangıcı</span></div>
-        <div class="stat"><strong>ERP</strong><span data-i18n="statErp">Kurumsal uygulamalar</span></div>
-        <div class="stat"><strong>RETAIL</strong><span data-i18n="statRetail">Perakende teknolojileri</span></div>
-        <div class="stat"><strong>SQL</strong><span data-i18n="statSql">Veri ve raporlama</span></div>
-      </section>
-
-      <section class="section about-section" id="about">
-        <div class="section-kicker">01 / <span data-i18n="aboutKicker">PROFİL</span></div>
-        <div class="section-content about-grid">
-          <h2 data-i18n="aboutTitle">Teknolojiyi,<br><em>işin gerçek ihtiyaçlarıyla</em><br>buluşturuyorum.</h2>
-          <div class="about-text">
-            <p data-i18n="aboutP1">ERP ve uygulama yönetimi alanındaki kariyerim boyunca kurumsal sistemlerin yönetimi, süreç tasarımı, entegrasyon koordinasyonu ve sistem iyileştirme çalışmalarında sorumluluk aldım. Nebim V3 ekosisteminde farklı ölçeklerdeki perakende ve hazır giyim operasyonlarıyla çalıştım.</p>
-            <p data-i18n="aboutP2">İş birimlerinin ihtiyaçlarını analiz ederek teknik ekipler, tedarikçiler ve son kullanıcılar arasında koordinasyon sağlıyorum. Önceliğim; güvenilir, sürdürülebilir ve operasyonu kesintiye uğratmayan çözümler üretmek.</p>
-            <div class="about-tags"><span>ERP MANAGEMENT</span><span>BUSINESS PROCESS</span><span>INTEGRATION</span><span>DATA & SQL</span></div>
+            <a class="btn btn-accent" href="cv/ahmet-kalenderoglu-cv-tr.pdf" download><span class="tr">CV'yi indir (PDF)</span><span class="en">Download CV (PDF, Turkish)</span></a>
           </div>
         </div>
-      </section>
-
-      <section class="section experience-section" id="experience">
-        <div class="section-kicker">02 / <span data-i18n="experienceKicker">KARİYER YOLCULUĞU</span></div>
-        <div class="section-heading"><h2 data-i18n="experienceTitle">İş deneyimi</h2><p data-i18n="experienceLead">Bilgi teknolojileri operasyonlarından ERP proje ve uygulama yönetimine uzanan kariyer.</p></div>
-        <div class="timeline">
-          <article class="timeline-item current"><div class="timeline-date">04.2026 — <span data-i18n="present">DEVAM</span></div><div class="timeline-body"><div class="timeline-head"><h3 data-i18n="job1">Kurumsal Uygulamalar Yöneticisi</h3><span class="current-label" data-i18n="currentRole">GÜNCEL</span></div><p class="company">Koton</p><p class="job-desc" data-i18n="job1desc">Kurumsal uygulamaların yönetimi ve iş süreçlerini destekleyen sistemlerin sürekliliği alanında görev alıyorum.</p></div></article>
-          <article class="timeline-item"><div class="timeline-date">06.2024 — 12.2025</div><div class="timeline-body"><h3 data-i18n="job2">ERP Proje Yöneticisi</h3><p class="company">Süvari Coşkun Hazır Giyim</p><ul data-i18n-list="job2bullets"><li>Nebim V3 ERP modüllerinin şirket prosedürleri ve iş akışlarıyla uyumlu çalışmasını yönettim.</li><li>ERP süreç tasarımı, e-dönüşüm uygulamaları ve üçüncü parti entegrasyonlarını koordine ettim.</li><li>Stored Procedure, Trigger ve JSON modelleri geliştirdim; T-SQL raporlarını iyileştirdim.</li><li>Versiyon geçişleri, UAT, hotfix ve canlıya alma süreçlerini yönettim.</li></ul></div></article>
-          <article class="timeline-item"><div class="timeline-date">01.2023 — 03.2024</div><div class="timeline-body"><h3 data-i18n="job3">Firma Sahibi</h3><p class="company">CTRL TECH LTD</p><p class="job-desc" data-i18n="job3desc">İngiltere'deki firmalara ERP ve teknoloji altyapısı konularında danışmanlık, eğitim ve kurulum hizmetleri sağladım.</p></div></article>
-          <article class="timeline-item"><div class="timeline-date">09.2022 — 01.2023</div><div class="timeline-body"><h3 data-i18n="job4">ERP Sistem Yöneticisi</h3><p class="company">Gizia Moda Tekstil</p><p class="job-desc" data-i18n="job4desc">Nebim V3 ERP desteği, e-ticaret ve depo-raf takip entegrasyonlarının düzenlenmesi çalışmalarında yer aldım.</p></div></article>
-          <article class="timeline-item"><div class="timeline-date">10.2021 — 08.2022</div><div class="timeline-body"><h3 data-i18n="job5">Bilgi İşlem Yöneticisi / Yönetmeni</h3><p class="company">Elle Ayakkabı</p><ul data-i18n-list="job5bullets"><li>Nebim V3 ERP süreç tasarımı ve proje takibini yürüttüm.</li><li>Ürün, satın alma, muhasebe, satış, depo, ithalat-ihracat, İK ve mağazacılık modüllerine destek verdim.</li><li>E-ticaret, omni-channel ve üçüncü parti yazılım entegrasyonlarını yönettim.</li><li>E-dönüşüm, sunucu, yedekleme, Active Directory ve mağaza teknolojileri süreçlerinde görev aldım.</li></ul></div></article>
-          <article class="timeline-item"><div class="timeline-date">12.2019 — 10.2021</div><div class="timeline-body"><h3 data-i18n="job6">ERP Proje Yöneticisi</h3><p class="company">AVS Bilişim</p><p class="job-desc" data-i18n="job6desc">Nebim V3 bayisi bünyesinde müşteri firmalara kurulum, eğitim, destek, süreç tasarımı, uyarlama, entegrasyon ve versiyon geçiş hizmetleri sağladım. Windows Server ve SQL Server kurulumlarında görev aldım.</p></div></article>
-          <article class="timeline-item"><div class="timeline-date">02.2016 — 11.2019</div><div class="timeline-body"><h3 data-i18n="job7">Bilgi İşlem Müdürü</h3><p class="company">Mekin Saraciye</p><p class="job-desc" data-i18n="job7desc">ERP desteği, sunucu ve ağ altyapısı, yedekleme, lisans ve web yönetimi, güvenlik sistemleri ve mağaza operasyonlarının IT sürekliliğini üstlendim.</p></div></article>
-          <article class="timeline-item"><div class="timeline-date">11.2010 — 12.2015</div><div class="timeline-body"><h3 data-i18n="job8">Bilgi İşlem Uzman Yardımcısı</h3><p class="company">BEDAŞ — Boğaziçi Elektrik Dağıtım A.Ş.</p><p class="job-desc" data-i18n="job8desc">Bilgisayar, yazıcı, ağ ve donanım sorunlarının çözümü ile son kullanıcı desteği sağladım.</p></div></article>
-          <article class="timeline-item"><div class="timeline-date">10.2010 — 11.2010</div><div class="timeline-body"><h3 data-i18n="intern">Bilgi İşlem Stajyeri</h3><p class="company">BEDAŞ — Boğaziçi Elektrik Dağıtım A.Ş.</p><p class="job-desc" data-i18n="internDesc">Bilgisayar bakımı, yazıcı ve ağ desteği süreçlerinde staj yaptım.</p></div></article>
-          <article class="timeline-item"><div class="timeline-date">11.2006 — 08.2010</div><div class="timeline-body"><h3 data-i18n="job9">Bilgi İşlem Elemanı</h3><p class="company">Desmer</p><p class="job-desc" data-i18n="job9desc">Bilgisayar bakımı, yazıcı ve ağ sorunlarının çözümü ile donanım desteği süreçlerinde görev aldım.</p></div></article>
+        <div class="contact-links">
+          <a href="mailto:ahmetkalenderoglu@gmail.com"><span>ahmetkalenderoglu@gmail.com</span><span class="arrow" aria-hidden="true">↗</span></a>
+          <a href="tel:+905464540384"><span>+90 (546) 454 03 84</span><span class="arrow" aria-hidden="true">↗</span></a>
+          <a href="https://tr.linkedin.com/in/ahmetkalenderoglu" target="_blank" rel="noopener noreferrer"><span><span class="tr">LinkedIn profili</span><span class="en">LinkedIn profile</span></span><span class="arrow" aria-hidden="true">↗</span></a>
+          <span class="location"><span class="tr">İstanbul, Türkiye</span><span class="en">Istanbul, Türkiye</span></span>
         </div>
-      </section>
+      </div>
+    </section>
+  </main>
 
-      <section class="section expertise-section" id="expertise">
-        <div class="section-kicker">03 / <span data-i18n="expertiseKicker">UZMANLIK ALANLARI</span></div>
-        <div class="section-heading"><h2 data-i18n="expertiseTitle">İş ve teknoloji kesişiminde</h2><p data-i18n="expertiseLead">Operasyonel ihtiyaçları teknik çözümlerle buluşturan çalışma alanları.</p></div>
-        <div class="expertise-grid">
-          <article class="expertise-item"><span class="expertise-number">01</span><h3 data-i18n="skill1">ERP & Uygulama Yönetimi</h3><p data-i18n="skill1desc">Nebim V3, modül yönetimi, uygulama desteği, versiyon ve hotfix süreçleri.</p><div class="skill-line"><span style="width:92%"></span></div></article>
-          <article class="expertise-item"><span class="expertise-number">02</span><h3 data-i18n="skill2">Proje & Süreç Yönetimi</h3><p data-i18n="skill2desc">İhtiyaç analizi, süreç tasarımı, proje takibi, UAT ve canlıya geçiş koordinasyonu.</p><div class="skill-line"><span style="width:88%"></span></div></article>
-          <article class="expertise-item"><span class="expertise-number">03</span><h3 data-i18n="skill3">Entegrasyon & E-Dönüşüm</h3><p data-i18n="skill3desc">E-ticaret, ödeme sistemleri, entegratörler, e-fatura, e-arşiv ve e-irsaliye süreçleri.</p><div class="skill-line"><span style="width:86%"></span></div></article>
-          <article class="expertise-item"><span class="expertise-number">04</span><h3 data-i18n="skill4">SQL & Veri Raporlama</h3><p data-i18n="skill4desc">SQL Server, T-SQL, Stored Procedure, Trigger ve raporlama iyileştirmeleri.</p><div class="skill-line"><span style="width:84%"></span></div></article>
-          <article class="expertise-item"><span class="expertise-number">05</span><h3 data-i18n="skill5">Perakende Teknolojileri</h3><p data-i18n="skill5desc">Mağaza sistemleri, omni-channel, depo süreçleri ve saha kullanıcı desteği.</p><div class="skill-line"><span style="width:90%"></span></div></article>
-          <article class="expertise-item"><span class="expertise-number">06</span><h3 data-i18n="skill6">IT Altyapı & Operasyon</h3><p data-i18n="skill6desc">Windows Server, Active Directory, ağ, VPN, yedekleme ve uç kullanıcı desteği.</p><div class="skill-line"><span style="width:82%"></span></div></article>
-        </div>
-        <div class="technology-row"><span>NEBIM V3</span><span>MICROSOFT SQL SERVER</span><span>T-SQL</span><span>WINDOWS SERVER</span><span>ACTIVE DIRECTORY</span><span>JSON</span><span>VMWARE</span><span>OMNI-CHANNEL</span></div>
-      </section>
+  <footer class="container footer">
+    <span>© <span id="year">2026</span> Ahmet Kalenderoğlu</span>
+    <a href="#home"><span class="tr">Yukarı çık ↑</span><span class="en">Back to top ↑</span></a>
+  </footer>
 
-      <section class="section education-section" id="education">
-        <div class="section-kicker">04 / <span data-i18n="educationKicker">EĞİTİM & GELİŞİM</span></div>
-        <div class="education-grid">
-          <div><h2 data-i18n="educationTitle">Öğrenmeye<br><em>devam ediyorum.</em></h2><p class="education-intro" data-i18n="educationLead">Teknik altyapımı işletme perspektifi ve güncel teknoloji alanlarıyla destekliyorum.</p></div>
-          <div class="education-list">
-            <article><span class="edu-date">07.2026 — <span data-i18n="ongoing">DEVAM EDİYOR</span></span><h3 data-i18n="edu1">Siber Güvenlik — Yüksek Lisans</h3><p>Ahmet Yesevi Üniversitesi</p></article>
-            <article><span class="edu-date">10.2011 — 06.2015</span><h3 data-i18n="edu2">İşletme — Lisans</h3><p>Anadolu Üniversitesi, Açıköğretim Fakültesi</p></article>
-            <article><span class="edu-date">09.2006 — 02.2010</span><h3 data-i18n="edu3">Bilgisayar Teknolojisi ve Programlama — Ön Lisans</h3><p>Mersin Üniversitesi</p></article>
-          </div>
-        </div>
-        <div class="certificates"><h3 data-i18n="certTitle">Sertifikalar & Eğitimler</h3><div class="certificate-tags"><span>HTML5 & CSS3 · 2020</span><span data-i18n="cert2">Sosyal Medya Uzmanlığı · 2020</span><span data-i18n="cert3">Server Management · 2019</span><span data-i18n="cert4">Web Tasarım · 2014</span><span data-i18n="cert5">Direksiyon Eğitmenliği · 2014</span><span data-i18n="cert6">Basketbol Antrenörlük Belgesi · 2015</span></div></div>
-        <div class="language-row"><span data-i18n="languageLabel">DİLLER</span><strong data-i18n="languageTurkish">Türkçe — Ana dil</strong><strong data-i18n="languageEnglish">İngilizce — Orta</strong></div>
-      </section>
-
-      <section class="contact-section" id="contact">
-        <div class="section-kicker">05 / <span data-i18n="contactKicker">İLETİŞİM</span></div>
-        <div class="contact-inner"><div><h2 data-i18n="contactTitle">Birlikte değer<br><em>üretelim.</em></h2><p data-i18n="contactLead">Profesyonel fırsatlar, ERP projeleri ve teknoloji iş birlikleri için benimle iletişime geçebilirsiniz.</p></div><div class="contact-links"><a href="mailto:ahmetkalenderoglu@gmail.com">ahmetkalenderoglu@gmail.com <span>↗</span></a><a href="tel:+905464540384">+90 (546) 454 03 84 <span>↗</span></a><a href="https://tr.linkedin.com/in/ahmetkalenderoglu" target="_blank" rel="noopener noreferrer">LinkedIn profili <span>↗</span></a><span>İstanbul, Türkiye</span></div></div>
-      </section>
-    </main>
-    <footer class="footer"><a class="wordmark" href="#home">AK<span>.</span></a><span>© <span id="year"></span> Ahmet Kalenderoğlu</span><a href="#home" data-i18n="backTop">Yukarı çık ↑</a></footer>
-  </div>
   <script src="assets/js/main.js"></script>
 </body>
 </html>

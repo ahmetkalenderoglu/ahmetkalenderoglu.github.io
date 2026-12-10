@@ -1,22 +1,46 @@
-const translations = {
-  tr: {},
-  en: {
-    navAbout:'About',navExperience:'Experience',navExpertise:'Expertise',navEducation:'Education',navContact:'Contact',downloadCv:'Download CV',
-    heroEyebrow:'ERP • RETAIL TECHNOLOGY • DIGITAL TRANSFORMATION',heroRole:'IT & ERP Project Manager',heroIntro:'I bridge enterprise ERP applications, retail operations and technology integrations. I combine technical expertise with business processes to deliver sustainable and efficient solutions.',exploreExperience:'Explore Experience',contactMe:'Get in Touch',careerSince:'CAREER SINCE 2006',noteTop:'Process & Project Management',noteBottom:'Business-focused technology approach',
-    statStart:'Career started',statErp:'Enterprise applications',statRetail:'Retail technology',statSql:'Data & reporting',aboutKicker:'PROFILE',aboutTitle:'Connecting technology<br><em>with real business needs.</em>',aboutP1:'Throughout my career in ERP and application management, I have taken responsibility for enterprise systems, process design, integration coordination and system improvement. I have worked with retail and apparel operations of different scales across the Nebim V3 ecosystem.',aboutP2:'I analyze business needs and coordinate between technical teams, vendors and end users. My priority is to deliver reliable, sustainable solutions that keep operations running smoothly.',
-    experienceKicker:'CAREER JOURNEY',experienceTitle:'Professional experience',experienceLead:'A career spanning IT operations, ERP project delivery and enterprise application management.',present:'PRESENT',currentRole:'CURRENT',job1:'Corporate Applications Manager',job1desc:'Responsible for corporate applications management.',job2:'ERP Project Manager',job2bullets:['Managed Nebim V3 ERP modules to align with company procedures and workflows.','Coordinated ERP process design, e-transformation applications and third-party integrations.','Developed Stored Procedures, Triggers and JSON models; improved T-SQL reports.','Managed version transitions, UAT, hotfix and production deployment processes.'],job3:'Company Owner',job3desc:'Provided ERP and technology infrastructure consulting, training and implementation services to companies in the UK.',job4:'ERP Systems Manager',job4desc:'Worked on Nebim V3 ERP support, e-commerce integration and warehouse/rack tracking integrations.',job5:'IT Manager',job5bullets:['Managed Nebim V3 ERP process design and project follow-up.','Supported product, purchasing, accounting, sales, warehouse, import-export, HR and retail modules.','Managed e-commerce, omnichannel and third-party software integrations.','Worked on e-transformation, servers, backups, Active Directory and store technology.'],job6:'ERP Project Manager',job6desc:'Delivered implementation, training, support, process design, customization, integration and version transition services to client companies at a Nebim V3 partner. Also worked on Windows Server and SQL Server installations.',job7:'IT Manager',job7desc:'Owned ERP support, server and network infrastructure, backup, licensing and web management, security systems and IT continuity for store operations.',job8:'Assistant IT Specialist',job8desc:'Provided computer, printer, network and hardware troubleshooting and end-user support.',job9:'IT Support Specialist',job9desc:'Worked on computer maintenance, printer and network troubleshooting, and hardware support.',intern:'IT Intern',internDesc:'Completed an internship supporting computer maintenance, printers and network operations.',
-    expertiseKicker:'AREAS OF EXPERTISE',expertiseTitle:'At the intersection of business and technology',expertiseLead:'Areas of work that connect operational needs with practical technology solutions.',skill1:'ERP & Application Management',skill1desc:'Nebim V3, module management, application support, version and hotfix processes.',skill2:'Project & Process Management',skill2desc:'Needs analysis, process design, project tracking, UAT and go-live coordination.',skill3:'Integration & E-Transformation',skill3desc:'E-commerce, payment systems, integrators, e-invoice, e-archive and e-dispatch processes.',skill4:'SQL & Data Reporting',skill4desc:'SQL Server, T-SQL, Stored Procedures, Triggers and reporting improvements.',skill5:'Retail Technology',skill5desc:'Store systems, omnichannel, warehouse processes and field user support.',skill6:'IT Infrastructure & Operations',skill6desc:'Windows Server, Active Directory, networking, VPN, backup and end-user support.',
-    educationKicker:'EDUCATION & DEVELOPMENT',educationTitle:'Always learning.',educationLead:'Building on my technical foundation with business perspective and current technology fields.',ongoing:'IN PROGRESS',edu1:'Cybersecurity — Master’s Degree',edu2:'Business Administration — Bachelor’s Degree',edu3:'Computer Technology and Programming — Associate Degree',certTitle:'Certificates & Training',cert2:'Social Media Specialist · 2020',cert3:'Introduction to Server Management · 2019',cert4:'Web Design · 2014',cert5:'Driving Instructor · 2014',cert6:'Basketball Coaching Certificate · 2015',languageLabel:'LANGUAGES',languageTurkish:'Turkish — Native',languageEnglish:'English — Intermediate',
-    contactKicker:'CONTACT',contactTitle:'Let’s create<br><em>value together.</em>',contactLead:'Feel free to reach out regarding professional opportunities, ERP projects and technology partnerships.',backTop:'Back to top ↑'
+(function () {
+  var root = document.documentElement;
+  var titles = {
+    tr: 'Ahmet Kalenderoğlu | Dijitalleşme & BT Yöneticisi',
+    en: 'Ahmet Kalenderoğlu | Digitalization & IT Manager'
+  };
+
+  function setLang(lang) {
+    if (lang !== 'tr' && lang !== 'en') lang = 'tr';
+    root.setAttribute('data-lang', lang);
+    root.lang = lang;
+    document.title = titles[lang];
+    document.querySelectorAll('[data-set-lang]').forEach(function (btn) {
+      btn.setAttribute('aria-pressed', btn.getAttribute('data-set-lang') === lang ? 'true' : 'false');
+    });
+    try { localStorage.setItem('lang', lang); } catch (e) {}
   }
-};
-const originalHTML = new Map();
-document.querySelectorAll('[data-i18n]').forEach(el=>originalHTML.set(el,el.innerHTML));
-const originalLists = new Map();
-document.querySelectorAll('[data-i18n-list]').forEach(el=>originalLists.set(el,el.innerHTML));
-let currentLang='tr';
-function setLanguage(lang){currentLang=lang;document.documentElement.lang=lang;const dict=translations[lang];document.querySelectorAll('[data-i18n]').forEach(el=>{const key=el.dataset.i18n;el.innerHTML=lang==='tr'?originalHTML.get(el):(dict[key]??originalHTML.get(el))});document.querySelectorAll('[data-i18n-list]').forEach(el=>{const key=el.dataset.i18nList;if(lang==='tr')el.innerHTML=originalLists.get(el);else if(dict[key])el.innerHTML=dict[key].map(item=>`<li>${item}</li>`).join('')});document.getElementById('languageToggle').textContent=lang==='tr'?'EN':'TR';document.title=lang==='tr'?'Ahmet Kalenderoğlu | IT & ERP Project Manager':'Ahmet Kalenderoğlu | IT & ERP Project Manager';}
-document.getElementById('languageToggle').addEventListener('click',()=>setLanguage(currentLang==='tr'?'en':'tr'));
-document.getElementById('menuToggle').addEventListener('click',()=>{const nav=document.querySelector('.nav');const open=nav.classList.toggle('open');document.getElementById('menuToggle').setAttribute('aria-expanded',String(open))});
-document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>{document.querySelector('.nav').classList.remove('open');document.getElementById('menuToggle').setAttribute('aria-expanded','false')}));
-document.getElementById('year').textContent=new Date().getFullYear();
+
+  setLang(root.getAttribute('data-lang') || 'tr');
+
+  document.querySelectorAll('[data-set-lang]').forEach(function (btn) {
+    btn.addEventListener('click', function () { setLang(btn.getAttribute('data-set-lang')); });
+  });
+
+  // Mobile menu
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('siteNav');
+  function closeMenu() {
+    nav.classList.remove('is-open');
+    toggle.setAttribute('aria-expanded', 'false');
+  }
+  if (toggle && nav) {
+    toggle.addEventListener('click', function () {
+      var open = nav.classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', closeMenu); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
+    document.addEventListener('click', function (e) {
+      if (!nav.contains(e.target) && !toggle.contains(e.target)) closeMenu();
+    });
+  }
+
+  var year = document.getElementById('year');
+  if (year) year.textContent = new Date().getFullYear();
+})();
