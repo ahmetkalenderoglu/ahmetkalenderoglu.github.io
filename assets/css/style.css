@@ -156,7 +156,10 @@ html[data-lang="tr"] .en, html[data-lang="en"] .tr { display: none !important; }
 .contact-links .arrow { color: var(--accent); }
 .contact-links .location { padding: 18px 0; color: var(--muted-dark); }
 
-.footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 32px; padding-bottom: 48px; font-size: 14px; color: var(--muted); }
+.footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding-top: 32px; padding-bottom: 48px; font-size: 14px; color: var(--muted); }
+
+.to-top { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 10px 16px; border: 1px solid #C9D3E0; border-radius: 999px; color: var(--ink); font-weight: 600; transition: border-color .15s ease, color .15s ease; }
+.to-top:hover { border-color: var(--link); color: var(--link); }
 
 /* Responsive */
 @media (max-width: 1024px) {

@@ -6,7 +6,7 @@ Türkçe / İngilizce, mobil uyumlu kişisel CV sitesi. GitHub Pages üzerinde s
 1. GitHub repository: `ahmetkalenderoglu/ahmetkalenderoglu.github.io`
 2. Bu paketteki dosyaları repository ana dizinine aynı klasör yapısıyla yükleyin; `index.html` kök dizinde olmalı.
 3. Var olan dosyaların üzerine yazın ve `main` branch üzerine commit edin.
-4. **Silmeyin:** `assets/images/profile.jpg` ve `cv/ahmet-kalenderoglu-cv-tr.pdf` repoda kalmalı (bu pakette yoktur, site onları kullanır).
+4. **Silmeyin:** `cv/ahmet-kalenderoglu-cv-tr.pdf` repoda kalmalı (bu pakette yoktur, site onu kullanır). `assets/images/profile.jpg` pakette güncel fotoğrafla gelir; eskisinin üzerine yazın.
 5. Settings → Pages bölümünde `main` / `/ (root)` seçili olmalı.
 6. Yayın adresi: https://ahmetkalenderoglu.github.io
 
@@ -23,11 +23,11 @@ Türkçe / İngilizce, mobil uyumlu kişisel CV sitesi. GitHub Pages üzerinde s
 - Kaynak/orijinal CV PDF'si pakete dahil değildir.
 - Üçüncü taraf referans kişilerin adları, telefonları ve e-posta adresleri web sitesinde ve indirilebilir CV'de bulunmaz.
 - Doğum tarihi/yaş, cinsiyet, askerlik ve ayrıntılı mahalle bilgisi yayınlanmaz.
-- İletişim bölümünde yalnızca CV sahibinin kendi iletişim bilgileri ve LinkedIn profili bulunur.
+- İletişim bölümünde yalnızca CV sahibinin kendi iletişim bilgileri ve LinkedIn profili bulunur. Telefon numarası WhatsApp sohbetini açar (wa.me).
 
 ## Dosyalar
 - `index.html`: web sitesi (TR + EN içerik)
 - `assets/css/style.css`: tasarım ve responsive düzen
 - `assets/js/main.js`: dil seçimi ve mobil menü
-- `assets/images/profile.jpg`: profil fotoğrafı (repoda mevcut)
+- `assets/images/profile.jpg`: profil fotoğrafı
 - `cv/ahmet-kalenderoglu-cv-tr.pdf`: kamuya açık, düzenlenmiş Türkçe CV (repoda mevcut)
