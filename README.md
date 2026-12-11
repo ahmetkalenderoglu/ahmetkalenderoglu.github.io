@@ -1,6 +1,6 @@
 # Ahmet Kalenderoğlu — Personal CV Website
 
-Türkçe / İngilizce, mobil uyumlu çevrimiçi CV. Sade, belge görünümlü tek sayfa; GitHub Pages üzerinde statik olarak çalışır. Tarayıcıdan yazdırıldığında temiz bir CV olarak çıkar.
+Türkçe / İngilizce, mobil uyumlu kişisel CV sitesi. GitHub Pages üzerinde statik olarak çalışır.
 
 ## GitHub Pages güncellemesi
 1. GitHub repository: `ahmetkalenderoglu/ahmetkalenderoglu.github.io`
@@ -28,6 +28,6 @@ Türkçe / İngilizce, mobil uyumlu çevrimiçi CV. Sade, belge görünümlü te
 ## Dosyalar
 - `index.html`: web sitesi (TR + EN içerik)
 - `assets/css/style.css`: tasarım ve responsive düzen
-- `assets/js/main.js`: dil seçimi
+- `assets/js/main.js`: dil seçimi ve mobil menü
 - `assets/images/profile.jpg`: profil fotoğrafı
 - `cv/ahmet-kalenderoglu-cv-tr.pdf`: kamuya açık, düzenlenmiş Türkçe CV (A4, 2 sayfa)
